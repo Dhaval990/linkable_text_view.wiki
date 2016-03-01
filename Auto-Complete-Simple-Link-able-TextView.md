@@ -1,3 +1,5 @@
+Simple way to create link text, such as @username or #hashtag, in Android TextView and EditText with multiautocomplete textview. link facebook and instagram
+
 **Features**
 
 1. **Match single strings or regex pattern to set links**
@@ -6,3 +8,4 @@
 1. **Set the underlined of the linked text**
 1. **Specify click actions of a specific word**
 1. **OnTextChangedListener listener for LinkableEditText**
+
